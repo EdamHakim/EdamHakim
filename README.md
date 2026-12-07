@@ -81,7 +81,7 @@
 
 <div align="center">
 
-  ![](https://github-readme-activity-graph.vercel.app/graph?username=EdamHakim&theme=react-dark&hide_border=true&area=true)
+  ![GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=EdamHakim&theme=react-dark&hide_border=true&area=true)
 
 </div>
 
